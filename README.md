@@ -45,8 +45,17 @@ and engineering work.
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/aws-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS" width="36" height="36" /></picture>
 </p>
 
-AI: agents (Hermes, OpenClaw), LLM APIs (Claude, GPT, Gemini, DeepSeek), AI-assisted development (Claude Code, Codex,
-OpenCode).
+<p>
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.103.0/icons/claude-color.svg" alt="Claude" title="Claude" width="36" height="36" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/openai-dark.svg" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.103.0/icons/openai.svg" alt="GPT" title="GPT" width="36" height="36" /></picture>
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.103.0/icons/gemini-color.svg" alt="Gemini" title="Gemini" width="36" height="36" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.103.0/icons/deepseek-color.svg" alt="DeepSeek" title="DeepSeek" width="36" height="36" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.103.0/icons/claudecode-color.svg" alt="Claude Code" title="Claude Code" width="36" height="36" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/codex-dark.svg" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.103.0/icons/codex.svg" alt="Codex" title="Codex" width="36" height="36" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/opencode-dark.svg" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.103.0/icons/opencode.svg" alt="OpenCode" title="OpenCode" width="36" height="36" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hermesagent-dark.svg" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.103.0/icons/hermesagent.svg" alt="Hermes Agent" title="Hermes Agent" width="36" height="36" /></picture>
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.103.0/icons/openclaw-color.svg" alt="OpenClaw" title="OpenClaw" width="36" height="36" />
+</p>
 
 ### Links
 
