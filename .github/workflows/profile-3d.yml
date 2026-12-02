@@ -4,7 +4,6 @@ on:
   schedule:
     - cron: '0 18 * * *'
   push:
-    branches: [main]
     paths: [.github/workflows/profile-3d.yml]
   workflow_dispatch:
 
