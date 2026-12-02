@@ -53,8 +53,8 @@ and engineering work.
 ### GitHub Stats
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
-  <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution calendar" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="profile-snake/github-snake-dark.svg" />
+  <img src="profile-snake/github-snake.svg" alt="Snake eating the GitHub contribution graph" width="100%" />
 </picture>
 
 ### Links
