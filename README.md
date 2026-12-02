@@ -14,58 +14,16 @@ and engineering work.
 - **Sociolla**: the internal POS system for the company's cafe, adding online pickup orders, QRIS payment and a live
   queue screen
 - **[Studio Bisnis](https://studiobisnis.com)** (founder): AI agents and company websites for small businesses
-- **[AI Meter Bar](https://github.com/davidwidagdo/ai-meter-bar)**: a macOS menu-bar app for AI quota, Claude profiles,
-  network and system meters
 
 ### Impact in numbers
 
 <img src="assets/impact.svg" alt="80,000 employees on one HRIS and payroll, 1M+ loyalty program users, under 100 ms average API after NestJS, 800+ employees on a live event app" width="100%" />
 
-| Years | Where | What shipped |
-|---|---|---|
-| 2020 - 2022 | Mayora Indah (contract) | HRIS and payroll for up to 80,000 employees; Oracle to PostgreSQL migration using Kafka |
-| 2022 - 2024 | SuperApp, YC W18 | Express to NestJS migration; loyalty program for 1M+ users; Best Engineer of the Quarter, Q1 and Q3 2024 |
-| 2025 - now | Sociolla | Price label SaaS; warehouse truck and dock scheduling; cafe POS; anniversary event app; prize-draw app |
+### GitHub activity
 
-### Private code, public notes
+<img src="assets/stats.svg" alt="GitHub activity in the last 12 months: contributions, active days, longest streak and busiest day" width="100%" />
 
-Most of my work is in private company repositories, so here is what is inside them.
-
-<details>
-<summary><b>Express to NestJS at SuperApp</b></summary>
-
-Scope: the backend services of a 1M+ user app, moved from Express to NestJS in an nx monorepo.
-Quality: 90%+ unit test coverage with Jest across the services.
-Result: average API response time under 100 ms.
-</details>
-
-<details>
-<summary><b>A multi-tenant SaaS for in-store price labels at Sociolla</b></summary>
-
-Scope: designed the architecture and built the foundation of a SaaS that manages digital price labels in retail stores.
-Integrations: billing providers and several label device vendor APIs.
-</details>
-
-<details>
-<summary><b>HRIS and payroll for 80,000 employees at Mayora Indah</b></summary>
-
-Scope: payroll, BPJS, holiday allowance, overtime and payslips for up to 80,000 employees.
-Security: wrote an encryption library for confidential employee data.
-Data: migrated production from Oracle to PostgreSQL using Kafka.
-</details>
-
-### How I ship
-
-1. **Plan first**: a short technical design (flow, contracts, failure cases, rollout) before code.
-2. **Reuse before build**: existing patterns and components first, a new one only with a reason.
-3. **Gates, not hope**: type-check, lint, build and tests at zero errors before anything is called done.
-4. **Live QA with evidence**: the real API and UI, checked at desktop, tablet and mobile widths.
-5. **Docs keep up**: the README says what the code does now.
-
-### Talk to me about
-
-Express to NestJS migrations · multi-tenant SaaS design · database migrations with Kafka · queues and workers
-(RabbitMQ, Kafka) · scheduling systems · putting AI agents to real work (Claude Code, Codex, Hermes)
+<sub>Most of my work is in private company repositories, so little of it is public here.</sub>
 
 ### Technologies
 
