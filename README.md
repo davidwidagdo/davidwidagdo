@@ -18,7 +18,7 @@ and engineering work.
 - **Mayora Indah** (2020 - 2022, contract): built the HR and payroll system for up to 80,000 employees.
 - **Studio Bisnis** (founder): AI agents and company websites for small businesses.
 
-### Technologies
+### Tech stack
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="36" height="36" />
