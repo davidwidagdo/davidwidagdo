@@ -7,23 +7,16 @@ I design, build and run backend and full-stack systems, from architecture to pro
 I care about reliable systems, clear technical decisions, helping engineers grow, and practical uses of AI in software
 and engineering work.
 
-### Building now
+### Experience highlights
 
-- **Sociolla**: a multi-tenant SaaS for digital price labels in retail stores, with billing providers and several label
-  device vendor APIs integrated
-- **Sociolla**: the internal POS system for the company's cafe, adding online pickup orders, QRIS payment and a live
-  queue screen
-- **[Studio Bisnis](https://studiobisnis.com)** (founder): AI agents and company websites for small businesses
-
-### Impact in numbers
-
-<img src="assets/impact.svg" alt="80,000 employees on one HRIS and payroll, 1M+ loyalty program users, under 100 ms average API after NestJS, 800+ employees on a live event app" width="100%" />
-
-### GitHub activity
-
-<img src="assets/stats.svg" alt="GitHub activity in the last 12 months: contributions, active days, longest streak and busiest day" width="100%" />
-
-<sub>Most of my work is in private company repositories, so little of it is public here.</sub>
+- **Sociolla** (2025 - present): designed the architecture and built the foundation of a multi-tenant SaaS for digital
+  price labels in retail stores; built a warehouse truck and dock scheduling system; developing the internal POS system
+  for the company's cafe; built the live event app for its 11th anniversary (800+ employees) and a prize-draw app for
+  company events.
+- **SuperApp, YC W18** (2022 - 2024): Best Engineer of the Quarter in Q1 and Q3 2024. Migrated services from Express to NestJS,
+  bringing average API response time under 100 ms with 90%+ test coverage. Built the loyalty program for 1M+ users.
+- **Mayora Indah** (2020 - 2022, contract): built the HR and payroll system for up to 80,000 employees.
+- **Studio Bisnis** (founder): AI agents and company websites for small businesses.
 
 ### Technologies
 
@@ -57,6 +50,15 @@ and engineering work.
   <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.103.0/icons/openclaw-color.svg" alt="OpenClaw" title="OpenClaw" width="36" height="36" />
 </p>
 
+### GitHub Stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
+  <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution calendar" width="100%" />
+</picture>
+
 ### Links
 
 [davidwidagdo.com](https://davidwidagdo.com) · [LinkedIn](https://www.linkedin.com/in/davidwidagdo/)
+
+<sub>Most of my work is in private company repositories, so little of it is public here.</sub>
