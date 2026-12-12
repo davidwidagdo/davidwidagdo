@@ -3,7 +3,7 @@
 **Full-Stack Software Engineer · Jakarta, Indonesia**
 
 I design, build and run backend and full-stack systems, from architecture to production monitoring.
-6+ years across SaaS, e-commerce and enterprise platforms, with 15+ projects delivered.
+6+ years across SaaS, e-commerce and enterprise platforms, with 35+ projects delivered.
 I care about reliable systems, clear technical decisions, helping engineers grow, and practical uses of AI in software
 and engineering work.
 
